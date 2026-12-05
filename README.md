@@ -4,7 +4,7 @@ Aplicación Android para gestionar al personal de una pequeña organización de 
 
 **Asignatura:** Desarrollo de Aplicaciones Móviles · M1 · S6
 **Docente:** Ing. Juan Pabón
-**Autor:** Héctor Gavin Bueno (trabajo individual autorizado por el docente)
+**Autor:** Héctor Gavin (trabajo individual autorizado por el docente)
 **Universidad Tecnológica Indoamérica** · 2026
 
 ## Funcionalidades
