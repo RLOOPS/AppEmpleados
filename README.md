@@ -73,4 +73,4 @@ app/src/test/.../ValidadorEmpleadoTest.kt
 
 ## Video demostrativo
 
-[Ver video](PEGAR_ENLACE_DEL_VIDEO)
+[Ver video en YouTube](https://youtu.be/MRnfo8oVyb8)
